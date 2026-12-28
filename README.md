@@ -30,6 +30,7 @@ This project focuses on analyzing a global retail store dataset using Microsoft 
 
 ## Project Files
 - `.pbix` – Complete Power BI project.
+- `.pdf` - Pdf version of the Power BI dashboard.
 - `Screenshots/` – Dashboard previews.
 - `Dataset` – Source data (if shareable).
 
